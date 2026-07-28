@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Вход - Ember Messenger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-screen">
+        <div class="auth-card">
+            <!-- Логотип -->
+            <div class="logo">
+                <div class="logo-icon">E</div>
+                <span>Ember</span>
+            </div>
+
+            <!-- Заголовок -->
+            <h1 class="auth-title">Добро пожаловать</h1>
+            <p class="auth-subtitle">Войдите в свой аккаунт</p>
+
+            <!-- Форма -->
+            <form class="auth-form" id="loginForm">
+                <div class="input-group">
+                    <label class="input-label">Email</label>
+                    <input 
+                        class="field" 
+                        id="loginEmail" 
+                        type="email" 
+                        placeholder="example@email.com" 
+                        required 
+                        autofocus
+                    />
+                </div>
+
+                <div id="loginError" class="auth-error"></div>
+
+                <button class="primary-button" type="submit">
+                    <span>Получить код</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"/>
+                        <polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                </button>
+            </form>
+
+            <!-- Разделитель -->
+            <div class="auth-divider">
+                <span>Или</span>
+            </div>
+
+            <!-- Ссылка на регистрацию -->
+            <div class="auth-switch">
+                <span>Нет аккаунта?</span>
+                <a href="register.html">Создать</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

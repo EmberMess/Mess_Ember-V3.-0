@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Регистрация - Ember Messenger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-screen">
+        <div class="auth-card">
+            <!-- Логотип -->
+            <div class="logo">
+                <div class="logo-icon">E</div>
+                <span>Ember</span>
+            </div>
+
+            <!-- Заголовок -->
+            <h1 class="auth-title">Создать аккаунт</h1>
+            <p class="auth-subtitle">Начните общение с друзьями</p>
+
+            <!-- Форма -->
+            <form class="auth-form" id="registerForm">
+                <div class="input-group">
+                    <label class="input-label">Имя</label>
+                    <input class="field" id="regName" type="text" placeholder="Ваше имя" required autofocus />
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">Email</label>
+                    <input class="field" id="regEmail" type="email" placeholder="example@email.com" required />
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">Юзернейм (необязательно)</label>
+                    <input class="field" id="regUsername" type="text" placeholder="@username" />
+                </div>
+
+                <div id="registerError" class="auth-error"></div>
+
+                <button class="primary-button" type="submit">
+                    <span>Зарегистрироваться</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </button>
+            </form>
+
+            <!-- Разделитель -->
+            <div class="auth-divider">
+                <span>Или</span>
+            </div>
+
+            <!-- Ссылка на вход -->
+            <div class="auth-switch">
+                <span>Уже есть аккаунт?</span>
+                <a href="login.html">Войти</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
